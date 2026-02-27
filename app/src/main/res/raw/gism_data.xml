@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="windows-1251" ?><document>
+    <t n="moscow" i="4368" c="russia" r="Москва" l="Россия" />
+    <t n="rome" i="3561" c="italy" r="Рим" l="Италия" />
+    <t n="nizhny-novgorod" i="4355" c="russia" r="Нижний Новгород" l="Россия" />
+    <t n="paris" i="1623" c="france" r="Париж" l="Франция" />
+    <t n="berlin" i="2391" c="germany" r="Берлин" l="Германия" />
+    <t n="kyiv" i="4944" c="ukraine" r="Киев" l="Украина" />
+    <t n="rio-de-janeiro" i="10452" c="Brazil" r="Рио-де-Жанейро" l="Бразилия" />
+    <t n="london" i="744" c="Great Britain" r="Лондон" l="Великобритания" />
+</document>
